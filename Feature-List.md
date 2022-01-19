@@ -22,11 +22,10 @@
 * Users can read messages in the channels
 * Users can edit / delete their own messages
 
-## 4. Direct Messages
+## 4. Members
 
-* Users can DM other users within the same org
-* Users can read messages in their DMs
-* Users can edit / delete their own messages
+* Users can add other users to the org they are in.
+* Org owners can delete users from their workspace.
 
 # Bonus Features
 
